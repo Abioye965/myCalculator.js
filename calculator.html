@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="calclator.css">
+</head>
+<body>
+    <div class="container">
+        <input type="text" id="display" style="white-space: wrap !important;" readonly>
+        <div class="row-span">
+            <button onclick="clearAll()">AC</button>
+            <button onclick="remove()">C</button>
+            <button onclick="percent()">%</button>
+            <button onclick="divide()">÷</button>
+        </div>
+        <div class="row-span">
+            <button onclick="seven()">7</button>
+            <button onclick="eight()">8</button>
+            <button onclick="nine()">9</button>
+            <button onclick="cross()">x</button>
+        </div>
+        <div class="row-span">
+            <button onclick="four()">4</button>
+            <button onclick="five()">5</button>
+            <button onclick="six()">6</button>
+            <button onclick="plus()">+</button>
+        </div>
+        <div class="row-span">
+            <button onclick="one()">1</button>
+            <button onclick="two()">2</button>
+            <button onclick="three()">3</button>
+            <button onclick="minus()">-</button>
+        </div>
+        <div class="bottom-span">
+            <button onclick="zero()">0</button>
+            <button onclick="double()">00</button>
+            <button onclick="dot()">.</button>
+            <button onclick="equal()">=</button>
+        </div>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+</html>
